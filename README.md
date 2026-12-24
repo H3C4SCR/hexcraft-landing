@@ -9,6 +9,10 @@ O projeto é um site estático sem framework, build ou backend. Isso deixa cada 
 ```text
 index.html       # homepage
 manifesto.html   # página editorial
+vazante.html     # aba do jogo Vazante
+jogo/            # demo do Vazante exportada da Godot para a web
+css/vazante.css  # estilos da aba do jogo
+js/vazante.js    # carrega o jogo quando a pessoa clica em "Jogar"
 css/base.css     # tokens, navegação, acessibilidade e rodapé
 css/home.css     # composição visual da homepage
 css/style.css    # estilos da página do manifesto
@@ -32,7 +36,7 @@ O contato é feito pelo link `mailto:contato@hexcraft.com.br`; o site não armaz
 
 ## Publicação
 
-1. Envie `index.html`, `manifesto.html`, `.htaccess`, `robots.txt`, `sitemap.xml`, `assets/`, `css/` e `js/` para `public_html`.
+1. Envie `index.html`, `manifesto.html`, `vazante.html`, `.htaccess`, `robots.txt`, `sitemap.xml`, `assets/`, `css/`, `js/` e `jogo/` para `public_html`.
 2. Crie `contato@hexcraft.com.br` na HostGator.
 3. Ative e teste HTTPS.
 4. Abra o endereço de e-mail na seção **Abrir portal**.

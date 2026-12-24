@@ -9,12 +9,14 @@ Envie para o document root do domínio, normalmente `public_html/`:
 ```text
 index.html
 manifesto.html
+vazante.html
 .htaccess
 robots.txt
 sitemap.xml
 assets/
 css/
 js/
+jogo/
 ```
 
 Não envie `.git/`, `server.log`, `setup-git.sh`, arquivos temporários ou antigos arquivos PHP do projeto.
