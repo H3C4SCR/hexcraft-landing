@@ -17,6 +17,30 @@ Options -Indexes
     Header always set Content-Security-Policy "default-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; object-src 'none'; img-src 'self' data:; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self'; connect-src 'self'"
 </IfModule>
 
+# Página do jogo Vazante: a Godot roda em WebAssembly, que precisa de 'wasm-unsafe-eval'.
+# As outras páginas continuam com a regra mais fechada acima.
+<Files "vazante.html">
+    <IfModule mod_headers.c>
+        Header always set Content-Security-Policy "default-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; object-src 'none'; img-src 'self' data: blob:; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self'"
+    </IfModule>
+</Files>
+
+<IfModule mod_mime.c>
+    AddType application/wasm .wasm
+</IfModule>
+
+# Diminui o download do jogo (o .wasm cai de 32 MB para uns 10 MB).
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE application/wasm
+</IfModule>
+
+# Quando sair versão nova do jogo, o navegador confere antes de usar a que guardou.
+<IfModule mod_headers.c>
+    <FilesMatch "\.(wasm|pck)$">
+        Header set Cache-Control "no-cache"
+    </FilesMatch>
+</IfModule>
+
 <FilesMatch "^(\.env|.*\.log)$">
     Require all denied
 </FilesMatch>

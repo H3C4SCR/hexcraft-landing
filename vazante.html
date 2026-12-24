@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090b12">
+    <meta name="description" content="Jogo de plataforma em pixel art num Pantanal futurista. Jogue a demo do Vazante direto no navegador.">
+    <meta property="og:title" content="Vazante — demo jogável">
+    <meta property="og:description" content="Jogo de plataforma em pixel art num Pantanal futurista. Jogue a demo do Vazante direto no navegador.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hexcraft.com.br/vazante.html">
+    <meta property="og:image" content="https://hexcraft.com.br/assets/vazante/capa.png">
+    <link rel="canonical" href="https://hexcraft.com.br/vazante.html">
+    <title>Vazante, jogue a demo — [HEX]CRAFT</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/vazante.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="home-page vazante-page">
+    <a class="skip-link" href="#main-content">Pular para o conteúdo</a>
+
+    <header class="site-header">
+        <nav class="site-nav container" aria-label="Navegação principal">
+            <a class="brand" href="index.html" aria-label="[HEX]CRAFT — início">
+                <span class="brand-mark" aria-hidden="true">⌬</span>
+                <span><b>[HEX]</b>CRAFT</span>
+            </a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Abrir menu">
+                <span></span><span></span>
+            </button>
+            <ul class="nav-links" id="primary-navigation">
+                <li><a href="index.html#about">A ideia</a></li>
+                <li><a href="index.html#experiments">Experimentos</a></li>
+                <li><a class="active" href="vazante.html" aria-current="page">Vazante</a></li>
+                <li><a href="manifesto.html">Manifesto</a></li>
+                <li><a class="nav-cta" href="index.html#contact">Invocar projeto <span aria-hidden="true">↗</span></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="game-hero" aria-labelledby="game-title">
+            <div class="container">
+                <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> JOGO // DEMO v0.1</p>
+                <h1 id="game-title">Vazante</h1>
+                <p class="hero-lead">Pantanal, 2165. A natureza despertou. Quando a água baixa, o rio deixa sucata do mundo antigo pelo caminho, e D1T0 sai da vila atrás dela.</p>
+
+                <div class="game-frame" id="game-frame">
+                    <canvas id="game-canvas" tabindex="0" aria-label="Jogo Vazante">Seu navegador não consegue mostrar o jogo.</canvas>
+                    <div class="game-cover" id="game-cover">
+                        <button class="button button-primary" id="game-play" type="button">Jogar a demo <span aria-hidden="true">▶</span></button>
+                        <progress id="game-progress" hidden aria-label="Carregando o jogo"></progress>
+                        <p id="game-status" role="status">Baixa até 40 MB na primeira vez.</p>
+                    </div>
+                </div>
+                <div class="game-tools">
+                    <button class="button button-quiet" id="game-fullscreen" type="button" disabled>Tela cheia <span aria-hidden="true">⛶</span></button>
+                    <p>Feito para computador, com controle ou teclado. No controle, aperte um botão depois que o jogo abrir.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="game-info" aria-labelledby="controls-title">
+            <div class="container game-info-layout">
+                <div>
+                    <p class="section-index">CONTROLES</p>
+                    <h2 id="controls-title">Como jogar</h2>
+                    <table class="controls-table">
+                        <thead><tr><th scope="col">Ação</th><th scope="col">Controle</th><th scope="col">Teclado</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">Andar</th><td>Analógico / Direcional</td><td>A D / Setas</td></tr>
+                            <tr><th scope="row">Correr</th><td>RB (R1) segurando</td><td>Shift</td></tr>
+                            <tr><th scope="row">Pular</th><td>A (Cruz)</td><td>Espaço</td></tr>
+                            <tr><th scope="row">Subir</th><td>Cima</td><td>W / Seta cima</td></tr>
+                            <tr><th scope="row">Agachar / Soltar</th><td>Baixo</td><td>S / Seta baixo</td></tr>
+                            <tr><th scope="row">Atacar</th><td>X (Quadrado)</td><td>J</td></tr>
+                            <tr><th scope="row">Pausar</th><td>Menu (Options)</td><td>Esc</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div>
+                    <p class="section-index">PLAYTEST</p>
+                    <h2>Conte o que achou</h2>
+                    <p>É uma demo de teste com 3 fases e um chefe. Travou em algum lugar? Achou difícil demais, ou fácil demais? Escreva contando até onde chegou.</p>
+                    <a class="email-link" href="mailto:contatoheca@gmail.com?subject=Vazante%20demo%20v0.1">contatoheca@gmail.com <span aria-hidden="true">↗</span></a>
+                    <img class="game-logo" src="assets/vazante/ghex.png" width="206" height="220" alt="GHEX, a marca de games da [HEX]CRAFT">
+                    <p class="game-credit">Um jogo de H3C4. Arte e sons feitos com ajuda de IA, a partir das ideias e dos desenhos do autor.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-layout">
+            <a class="brand" href="index.html" aria-label="Voltar ao início"><span class="brand-mark" aria-hidden="true">⌬</span><span><b>[HEX]</b>CRAFT</span></a>
+            <p>Feito com curiosidade, código e um toque de magia.</p>
+            <p class="footer-code">H3C4 + ARQUEIRA LUNAR / 2026</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+    <script src="jogo/index.js" defer></script>
+    <script src="js/vazante.js" defer></script>
+</body>
+</html>
