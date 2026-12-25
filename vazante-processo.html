@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090b12">
+    <meta name="description" content="Do caderno à demo jogável: desenhos, blocos de teste, pixel art, música e o uso de IA no jogo Vazante.">
+    <meta property="og:title" content="Como o Vazante foi feito">
+    <meta property="og:description" content="Do caderno à demo jogável: desenhos, blocos de teste, pixel art, música e o uso de IA no jogo Vazante.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://hexcraft.com.br/vazante-processo.html">
+    <meta property="og:image" content="https://hexcraft.com.br/assets/vazante/capa.png">
+    <link rel="canonical" href="https://hexcraft.com.br/vazante-processo.html">
+    <title>Como o Vazante foi feito — [HEX]CRAFT</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/vazante.css">
+    <link rel="stylesheet" href="css/vazante-processo.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="home-page vazante-page">
+    <a class="skip-link" href="#main-content">Pular para o conteúdo</a>
+
+    <header class="site-header">
+        <nav class="site-nav container" aria-label="Navegação principal">
+            <a class="brand" href="index.html" aria-label="[HEX]CRAFT — início">
+                <span class="brand-mark" aria-hidden="true">⌬</span>
+                <span><b>[HEX]</b>CRAFT</span>
+            </a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Abrir menu">
+                <span></span><span></span>
+            </button>
+            <ul class="nav-links" id="primary-navigation">
+                <li><a href="index.html#about">A ideia</a></li>
+                <li><a href="index.html#experiments">Experimentos</a></li>
+                <li><a class="active" href="vazante.html">Vazante</a></li>
+                <li><a href="manifesto.html">Manifesto</a></li>
+                <li><a class="nav-cta" href="index.html#contact">Invocar projeto <span aria-hidden="true">↗</span></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="game-hero making-hero" aria-labelledby="making-title">
+            <div class="container making-hero-layout">
+                <div>
+                    <nav class="game-tabs" aria-label="Páginas do Vazante">
+                        <a href="vazante.html">Jogar</a>
+                        <a href="vazante-processo.html" aria-current="page">Como foi feito</a>
+                    </nav>
+                    <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> VAZANTE // BASTIDORES</p>
+                    <h1 id="making-title">Como o Vazante foi feito</h1>
+                    <p class="hero-lead">Começou num caderno azul e hoje roda no navegador, com três fases e um chefe. Aqui estão os desenhos, os blocos de teste e as escolhas que levaram até a primeira demo.</p>
+                    <p class="making-byline">Por H3C4, dezembro de 2026</p>
+                </div>
+                <img src="assets/vazante/processo/caderno.webp" width="900" height="1328" alt="Caderno azul com a palavra Vazante escrita à mão na capa, o número 1 no canto e uma caneta vermelha em cima.">
+            </div>
+        </section>
+
+        <section class="making-step" aria-labelledby="caderno">
+            <div class="container">
+                <div class="making-text">
+                    <p class="section-index">O CADERNO</p>
+                    <div>
+                        <h2 id="caderno">Primeiro, o papel</h2>
+                        <p>Antes de ter fase, o Vazante teve página. Foi no caderno que apareceram o D1T0, de chapéu, bolsa a tiracolo e peixeira, a viola, as ferramentas e as criaturas do nosso folclore.</p>
+                        <p>Também foi ali que rabisquei o que ele sabe fazer: andar, correr, pular, se pendurar, se erguer e agachar. Todos esses movimentos estão na demo.</p>
+                    </div>
+                </div>
+                <div class="making-media media-duo">
+                        <figure>
+                            <img src="assets/vazante/processo/caderno-d1t0.webp" width="900" height="1500" alt="Página do caderno com vários esboços a caneta do D1T0, com chapéu, bolsa e peixeira, ao lado de uma viola e de uma bolsa." loading="lazy">
+                            <figcaption>D1T0 Ney, com a peixeira, a bolsa e a viola.</figcaption>
+                        </figure>
+                        <figure>
+                            <img src="assets/vazante/processo/caderno-acoes.webp" width="900" height="1350" alt="Página dividida em faixas com bonecos fazendo as ações: andar e correr, pular, pendurar e erguer-se, agachar." loading="lazy">
+                            <figcaption>Os movimentos, faixa por faixa.</figcaption>
+                        </figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="making-step" aria-labelledby="recomeco">
+            <div class="container">
+                <div class="making-text">
+                    <p class="section-index">JULHO A DEZEMBRO</p>
+                    <div>
+                        <h2 id="recomeco">Um protótipo e um recomeço</h2>
+                        <p>Em julho fiz um primeiro protótipo na Godot. O D1T0 andava, pulava e tinha uma sucata para pegar. Em 5 de dezembro recomecei do zero, desta vez com um documento dizendo o que o jogo é: um pantaneiro sucateiro, no Pantanal de 2165, numa terra onde a natureza despertou depois da guerra.</p>
+                        <p>Sou iniciante em programação, então a regra foi dar um passo por vez. Teve tropeço bobo também. Durante um tempo a sucata simplesmente não era coletada, porque num lugar o nome do D1T0 estava escrito com a letra O e no outro com o número zero.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="making-step" aria-labelledby="blocos">
+            <div class="container">
+                <div class="making-text">
+                    <p class="section-index">15 A 21 DE DEZEMBRO</p>
+                    <div>
+                        <h2 id="blocos">Blocos antes de beleza</h2>
+                        <p>As fases nasceram feias de propósito. Retângulo verde era chão, azul era água, laranja era fogueira. Assim dava para testar pulo, golpe, inimigo e puzzle sem me apegar ao desenho.</p>
+                        <p>Em 17 de dezembro o protótipo estava completo, com uma fase do começo ao fim. No dia 21 já eram três: Mata das Picadas, Cordilheira Alta e Porto Seco, com o Urubu-Rei esperando no final.</p>
+                    </div>
+                </div>
+                <div class="making-media media-stack">
+                        <figure>
+                            <img src="assets/vazante/processo/fase-1-blocos.webp" width="1152" height="648" alt="Começo da Fase 1 feito só de retângulos coloridos sobre um fundo cinza." class="pixel" loading="lazy">
+                            <figcaption>O começo da Fase 1 em blocos de teste.</figcaption>
+                        </figure>
+                        <figure>
+                            <img src="assets/vazante/processo/fase-1-arte.webp" width="1152" height="648" alt="O mesmo trecho da Fase 1 com mata, céu de fim de tarde, araras e um guindaste ao longe." class="pixel" loading="lazy">
+                            <figcaption>O mesmo trecho na primeira amostra de arte. As placas depois viraram avisos no topo da tela.</figcaption>
+                        </figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="making-step" aria-labelledby="pixel">
+            <div class="container">
+                <div class="making-text">
+                    <p class="section-index">23 DE DEZEMBRO</p>
+                    <div>
+                        <h2 id="pixel">Do papel para o pixel</h2>
+                        <p>Com as fases funcionando, chegou a hora de vestir o jogo. O D1T0 do primeiro protótipo virou um boneco menor, com animação para cada movimento, e manteve as cores do original.</p>
+                        <p>Os Abutres e o Urubu-Rei saíram de desenhos meus feitos à caneta. No papel, o rei da gangue já tem braço mecânico e moto.</p>
+                    </div>
+                </div>
+                <div class="making-media media-pairs">
+                        <figure class="sketch-pair">
+                            <div>
+                                <img src="assets/vazante/processo/pixel-d1t0.webp" width="400" height="600" alt="D1T0 em pixel art detalhada, de frente, na versão do primeiro protótipo." class="pixel" loading="lazy">
+                                <picture><source srcset="assets/vazante/processo/d1t0-parado.webp" media="(prefers-reduced-motion: reduce)"><img src="assets/vazante/processo/d1t0-correndo.webp" width="480" height="720" alt="D1T0 correndo em pixel art, na versão animada da demo." class="pixel" loading="lazy"></picture>
+                            </div>
+                            <figcaption>D1T0: no primeiro protótipo e correndo na demo.</figcaption>
+                        </figure>
+                        <figure class="sketch-pair">
+                            <div>
+                                <img src="assets/vazante/processo/caderno-urubu-rei.webp" width="720" height="959" alt="Esboço a caneta do Urubu-Rei em pé ao lado da moto, com um braço mecânico." loading="lazy">
+                                <img src="assets/vazante/processo/pixel-urubu-rei.webp" width="600" height="800" alt="Urubu-Rei em pixel art, montado na moto e com a marreta no ombro." class="pixel" loading="lazy">
+                            </div>
+                            <figcaption>Urubu-Rei, o chefe da demo.</figcaption>
+                        </figure>
+                        <figure class="sketch-pair">
+                            <div>
+                                <img src="assets/vazante/processo/caderno-abutre.webp" width="720" height="958" alt="Esboço a caneta de um Abutre com um porrete no ombro." loading="lazy">
+                                <img src="assets/vazante/processo/pixel-capanga.webp" width="600" height="800" alt="Capanga do Porrete em pixel art, no meio de um golpe." class="pixel" loading="lazy">
+                            </div>
+                            <figcaption>O Abutre que virou o Capanga do Porrete.</figcaption>
+                        </figure>
+                        <figure class="sketch-pair">
+                            <div>
+                                <img src="assets/vazante/processo/caderno-seguranca.webp" width="720" height="960" alt="Esboço a caneta de um segurança de colete, boné e joelheiras." loading="lazy">
+                                <img src="assets/vazante/processo/pixel-atirador.webp" width="600" height="800" alt="Atirador em pixel art, apontando a arma." class="pixel" loading="lazy">
+                            </div>
+                            <figcaption>O segurança que virou o Atirador.</figcaption>
+                        </figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="making-step" aria-labelledby="som">
+            <div class="container">
+                <div class="making-text">
+                    <p class="section-index">O SOM</p>
+                    <div>
+                        <h2 id="som">Viola de cocho e lata batida</h2>
+                        <p>A música parte de casa: a viola de cocho na batida do cururu, o ganzá e o mocho. Por cima entram um baixo eletrônico sujo, rádio velho e som de lata. Os instrumentos são todos criados por código, sem gravação de terceiros.</p>
+                    </div>
+                </div>
+                <figure class="making-audio">
+                    <figcaption>Tema da Fase 1, Mata das Picadas</figcaption>
+                    <audio controls preload="none" src="assets/vazante/processo/musica-fase-1.mp3"></audio>
+                </figure>
+            </div>
+        </section>
+
+        <section class="making-step" aria-labelledby="ia">
+            <div class="container">
+                <div class="making-text">
+                    <p class="section-index">AS FERRAMENTAS</p>
+                    <div>
+                        <h2 id="ia">Onde entra a IA</h2>
+                        <p>O jogo é feito na Godot. A arte, a música e parte do código foram feitas com ajuda de IA, com a minha direção.</p>
+                        <p>Na prática, o mundo, os personagens e os desenhos de origem são meus. A IA ajuda a transformar isso em código, pixel art e som. Eu escolho, testo no controle, peço mudança e decido o que entra. O estilo da arte e o da música, por exemplo, só foram para o jogo inteiro depois que aprovei uma amostra.</p>
+                    </div>
+                </div>
+                <div class="making-media media-stack">
+                        <figure>
+                            <img src="assets/vazante/processo/captura-2.webp" width="1920" height="1080" alt="Fase 1 na demo: D1T0 sobre uma plataforma de madeira, com um Atirador mais adiante e tuiuiús no alagado." class="pixel" loading="lazy">
+                            <figcaption>A Fase 1 como está na demo.</figcaption>
+                        </figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="making-step" aria-labelledby="depois">
+            <div class="container">
+                <div class="making-text">
+                    <p class="section-index">O QUE VEM DEPOIS</p>
+                    <div>
+                        <h2 id="depois">O caderno ainda tem página</h2>
+                        <p>A demo está em teste. Primeiro quero ouvir quem jogou e ajustar. Depois, a ideia é levar o jogo para dentro da vila, trocar sucata por melhorias e fazer o rio encher e baixar, mudando o mapa.</p>
+                        <p>E tem muita criatura no papel que ainda não apareceu no jogo, como estas.</p>
+                    </div>
+                </div>
+                <div class="making-media media-trio">
+                        <figure>
+                            <img src="assets/vazante/processo/caderno-boitata.webp" width="800" height="1200" alt="Desenho colorido do Boitatá, uma cobra enrolada coberta de olhos, sobre o fogo e um céu azul." loading="lazy">
+                            <figcaption>Boitatá</figcaption>
+                        </figure>
+                        <figure>
+                            <img src="assets/vazante/processo/caderno-mula.webp" width="800" height="1200" alt="Desenho colorido da Mula sem Cabeça, com fogo no lugar da cabeça." loading="lazy">
+                            <figcaption>Mula sem Cabeça</figcaption>
+                        </figure>
+                        <figure>
+                            <img src="assets/vazante/processo/caderno-carcara.webp" width="800" height="1200" alt="Desenho de dois carcarás em voo." loading="lazy">
+                            <figcaption>Carcará</figcaption>
+                        </figure>
+                </div>
+                <div class="making-end">
+                    <a class="button button-primary" href="vazante.html">Jogar a demo <span aria-hidden="true">▶</span></a>
+                    <a class="email-link" href="mailto:contatoheca@gmail.com?subject=Vazante%20demo%20v0.1">contatoheca@gmail.com <span aria-hidden="true">↗</span></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-layout">
+            <a class="brand" href="index.html" aria-label="Voltar ao início"><span class="brand-mark" aria-hidden="true">⌬</span><span><b>[HEX]</b>CRAFT</span></a>
+            <p>Feito com curiosidade, código e um toque de magia.</p>
+            <p class="footer-code">H3C4 + ARQUEIRA LUNAR / 2026</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+/* [HEX]CRAFT — "Como foi feito", a história do jogo Vazante */
+
+.making-hero-layout { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 4rem; align-items: center; }
+.making-hero-layout > img { display: block; width: 100%; max-width: 24rem; height: auto; justify-self: end; }
+.making-hero h1 { max-width: 9ch; }
+.making-byline { margin: 0; color: var(--muted); font-family: var(--mono); font-size: 0.8rem; }
+
+.making-step { padding: 5rem 0; border-top: 1px solid var(--line); }
+.making-text { display: grid; grid-template-columns: minmax(10rem, 0.35fr) 1fr; gap: 4rem; }
+.making-text h2 { margin: 0 0 1.5rem; font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 500; letter-spacing: -0.04em; line-height: 1.05; text-wrap: balance; }
+.making-text .section-index { padding-top: 0.8rem; }
+.making-text p:not(.section-index) { max-width: 40rem; margin: 0 0 1.1rem; color: #c3c7d1; font-size: 1.1rem; line-height: 1.65; }
+
+.making-step figure { margin: 0; }
+.making-step figure img { display: block; width: 100%; height: auto; }
+.making-step figcaption { margin-top: 0.7rem; color: var(--muted); font-size: 0.9rem; }
+.pixel { image-rendering: pixelated; }
+
+.making-media { display: grid; gap: 2rem; margin-top: 3rem; }
+.media-duo { grid-template-columns: 1fr 1fr; align-items: start; }
+.media-duo img { aspect-ratio: 2 / 3; object-fit: cover; object-position: top; }
+.media-trio { grid-template-columns: repeat(3, 1fr); }
+.media-pairs { grid-template-columns: 1fr 1fr; gap: 2.5rem 2rem; }
+
+.sketch-pair > div { display: grid; grid-template-columns: 1fr 1fr; }
+.sketch-pair img { aspect-ratio: 3 / 4; object-fit: cover; }
+
+.making-audio { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 2rem; margin-top: 2rem; padding: 1.5rem 0 0; }
+.making-step .making-audio figcaption { margin: 0; color: var(--paper); font-size: 1rem; }
+.making-audio audio { flex: 1 1 18rem; max-width: 34rem; color-scheme: dark; }
+
+.making-end { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem 2.5rem; margin-top: 4rem; }
+.making-end .email-link { font-size: 1.1rem; }
+
+@media (max-width: 900px) {
+    .making-hero-layout { grid-template-columns: 1fr; gap: 3rem; }
+    .making-hero-layout > img { max-width: 18rem; justify-self: start; }
+    .making-text { grid-template-columns: 1fr; gap: 0.8rem; }
+    .making-text .section-index { padding-top: 0; }
+}
+
+@media (max-width: 600px) {
+    .making-step { padding: 3.5rem 0; }
+    .media-duo, .media-trio, .media-pairs { grid-template-columns: 1fr; }
+}
