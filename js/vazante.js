@@ -61,6 +61,7 @@
                 new ResizeObserver(resizeCanvas).observe(frame);
                 frame.scrollIntoView();
                 canvas.focus({ preventScroll: true });
+                window.goatcounter?.count?.({ path: 'vazante-abriu', title: 'O jogo abriu', event: true });
             }).catch(showError);
         });
 

@@ -1,0 +1,35 @@
+# Publica o site na HostGator. Só roda quando alguém com acesso ao repositório
+# clica em Actions > Publicar site > Run workflow. Passo a passo: HOSTGATOR-DEPLOY.md
+name: Publicar site
+
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "conferir testa o acesso e lista os arquivos, sem enviar; publicar envia"
+        type: choice
+        options: [conferir, publicar]
+        default: conferir
+
+permissions:
+  contents: read
+
+concurrency: publicar-site
+
+jobs:
+  publicar:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: hostgator
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: sudo apt-get update && sudo apt-get install -y lftp
+      - run: .github/scripts/publicar.sh "$MODO"
+        env:
+          MODO: ${{ inputs.modo }}
+          FTP_SERVIDOR: ${{ secrets.FTP_SERVIDOR }}
+          FTP_USUARIO: ${{ secrets.FTP_USUARIO }}
+          LFTP_PASSWORD: ${{ secrets.FTP_SENHA }}
