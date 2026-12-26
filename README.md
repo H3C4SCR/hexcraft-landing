@@ -20,6 +20,8 @@ css/home.css     # composição visual da homepage
 css/style.css    # estilos da página do manifesto
 js/main.js       # menu, navegação, foco e reveal
 js/effects.js    # efeito visual opcional do hero
+js/medicao.js    # contagem de visitas (GoatCounter), desligada até receber o código
+js/count.js      # script do GoatCounter, guardado aqui para não carregar código de fora
 assets/favicon.svg
 .htaccess        # HTTPS, headers e bloqueios Apache
 ```
@@ -47,4 +49,4 @@ O passo a passo completo está em `HOSTGATOR-DEPLOY.md`.
 
 ## Segurança
 
-Como não existe backend nem coleta de dados, a superfície de ataque é menor: não há sessão, banco de dados, endpoint de formulário, credenciais ou envio automático de e-mail. O `.htaccess` força HTTPS, bloqueia listagem de diretórios e adiciona headers de segurança.
+Como não existe backend, a superfície de ataque é menor: não há sessão, banco de dados, endpoint de formulário, credenciais ou envio automático de e-mail. O `.htaccess` força HTTPS, bloqueia listagem de diretórios e adiciona headers de segurança.

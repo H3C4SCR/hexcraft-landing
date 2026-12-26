@@ -72,7 +72,7 @@ Depois de criar a conta de e-mail, teste o webmail e clique no endereço da seç
 
 - sem endpoint público de formulário;
 - sem sessão, banco ou credenciais no site;
-- sem armazenamento de dados pessoais;
+- contagem de visitas sem cookies, quando ligada em `js/medicao.js`;
 - HTTPS obrigatório;
 - HSTS após o SSL;
 - listagem de diretórios desativada;
