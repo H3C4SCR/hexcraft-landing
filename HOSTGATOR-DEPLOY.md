@@ -10,6 +10,7 @@ Envie para o document root do domínio, normalmente `public_html/`:
 index.html
 manifesto.html
 vazante.html
+vazante-processo.html
 .htaccess
 robots.txt
 sitemap.xml
