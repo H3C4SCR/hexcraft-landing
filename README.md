@@ -20,7 +20,7 @@ css/home.css     # composição visual da homepage
 css/style.css    # estilos da página do manifesto
 js/main.js       # menu, navegação, foco e reveal
 js/effects.js    # efeito visual opcional do hero
-js/medicao.js    # contagem de visitas (GoatCounter), desligada até receber o código
+js/medicao.js    # contagem de visitas (GoatCounter)
 js/count.js      # script do GoatCounter, guardado aqui para não carregar código de fora
 assets/favicon.svg
 .htaccess        # HTTPS, headers e bloqueios Apache
