@@ -46,7 +46,7 @@
                 canvasResizePolicy: 0,
                 focusCanvas: true,
                 // Tamanhos em bytes, para a barra de progresso andar mesmo com os arquivos compactados.
-                fileSizes: { 'jogo/index.pck': 8615716, 'jogo/index.wasm': 32012415 },
+                fileSizes: { 'jogo/index.pck': 8618164, 'jogo/index.wasm': 32012415 },
             });
             engine.startGame({
                 onProgress: (current, total) => {
